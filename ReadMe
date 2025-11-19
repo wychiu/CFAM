@@ -1,0 +1,49 @@
+INSTRUCTIONS TO RUN CFAM research project
+
+CFAM workign can be understood from paper
+S. H. Manoharan, W. -Y. Chiu and C. -T. Huang, "Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation," in IEEE Transactions on Automation Science and Engineering, vol. 22, pp. 16131-16143, 2025, doi: 10.1109/TASE.2025.3573814. 
+
+WORKING:
+1. CFAM gets the current map, final goal and provides a point in the map.
+2. Local controller gives command for the robot to move to this given point in the map.
+
+LOCAL CONTROLLER:
+This local controller can be of your choice, this model was tested on gazebo simulator, habitat simulator and real robot. For each test environment different type of actions and different control methods so this code will not incorporate those, yet there is a snippets of code for working with gazebo simulator.
+
+MINIMUM REQUIREMENTS:
+Ubuntu 20.04
+keras                           2.6.0
+keras-nightly                   2.14.0.dev2023070407
+Keras-Preprocessing             1.1.2
+matplotlib                      3.7.2
+opencv-python-headless          4.9.0.80
+pandas                          1.3.2
+Pillow                          10.0.1
+PyQt5                           5.15.10
+PyQt5-Qt5                       5.15.2
+PyQt5-sip                       12.13.0
+pyqtgraph                       0.12.2
+pyrsistent                      0.18.0
+PySocks                         1.7.1
+python-dateutil                 2.8.2
+python-qt-binding               0.4.4
+pytorch-lightning               2.1.3
+scikit-image                    0.21.0
+scikit-learn                    0.24.2
+scipy                           1.10.1
+tensorboard                     2.6.0
+tensorboard-data-server         0.7.1
+tensorboard-plugin-wit          1.8.0
+tensorflow                      2.6.0
+tf                              1.13.2
+torch                           1.12.1
+torchaudio                      0.12.1
+torchmetrics                    1.3.0
+torchvision                     0.13.1
+
+
+TO RUN:
+1. open Main.py
+2. Define the goal 
+3. Run
+Make sure you have low level controller of your interest in the commented area of the code
